@@ -1,0 +1,190 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-image: url("imgs/bilde.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    color: white;
+
+    margin-top: 100px;
+    padding-bottom: 100px;
+}
+
+.top-nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 15px 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-nav h1 {
+    font-family: 'Playfair Display', serif;
+    color: white;
+}
+
+.top-nav nav {
+    display: flex;
+    gap: 25px;
+}
+
+.top-nav nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+.top-nav nav a:hover {
+    color: rgb(125, 111, 111);
+}
+
+.hero {
+    text-align: center;
+    margin-top: 150px;
+}
+
+.hero h2 {
+    font-size: 40px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: rgb(88, 60, 48);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+.menu {
+    text-align: center;
+    padding: 50px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.menu h2 {
+    font-size: 40px;
+    color: rgb(255, 255, 255);
+    margin-bottom: 30px;
+}
+
+.menu-img {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 12px;
+    margin-top: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+
+.contact {
+    max-width: 1000px;
+    margin: auto;
+    padding: 50px;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 40px;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.contact-info {
+    text-align: left;
+    font-size: 18px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.contact-form button {
+    background: white;
+    color: black;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+.footer {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    
+    width: 90%;
+    max-width: 800px;
+
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(12px);
+
+    border-radius: 20px;
+    padding: 20px;
+
+    text-align: center;
+    color: white;
+
+    box-shadow: 0 10px 40px rgba(0,0,0,0.25);
+
+    opacity: 0;
+    animation: fadeUp 1s ease forwards;
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+    }
+}
+
+.socials a {
+    margin: 0 10px;
+    font-size: 22px;
+    text-decoration: none;
+    color: white;
+}
+
+.socials a:hover {
+    color: rgb(255, 255, 255);
+    transform: scale(1.2);
+}
